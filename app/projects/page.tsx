@@ -35,6 +35,8 @@ export default function AllProjects() {
                     <Card img="/p4.png" title="Brand Promoting" link="https://github.com/Haseeb178/Brand-Promoting-Web" />
                     <Card img="/p5.png" title="Seller Growth " link="https://sellergrowthvalley.com/" />
                     <Card img="/p6.png" title="Digital Agency" link="https://alphotix.com/" />
+                    <Card img="/p7.png" title="Clinic Web Design (Figma)" link="https://www.figma.com/design/pfJLhjIq6HvWVpl2z7ylum/Untitled?node-id=0-1&p=f" />
+                    <Card img="/p8.png" title="AI Hero Page Design (Figma)" link="https://www.figma.com/design/FK8c11ft3veaHIvPIKlzzF/Untitled?node-id=1-2" />
                 </div>
             </section>
         </FadeIn>
