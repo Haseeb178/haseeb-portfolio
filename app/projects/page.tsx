@@ -29,14 +29,16 @@ export default function AllProjects() {
                 </h1>
 
                 <div className="section-box grid md:grid-cols-3 gap-8">
-                    <Card img="/p5.png" title="Seller Growth " link="https://sellergrowthvalley.com/" />
-                    <Card img="/p6.png" title="Digital Agency" link="https://alphotix.com/" />
-                    <Card img="/p1.png" title="POSales System" link="https://github.com/Haseeb178/POSales" />
-                    <Card img="/p2.png" title="Tech-Shop" link="https://github.com/Haseeb178/techshop-project" />
-                    <Card img="/p3.png" title="Netflix-Clone" link="https://github.com/Haseeb178/netflix-clone" />
-                    <Card img="/p4.png" title="Brand Promoting" link="https://github.com/Haseeb178/Brand-Promoting-Web" />
-                    <Card img="/p7.png" title="Clinic Web Design (Figma)" link="https://www.figma.com/design/pfJLhjIq6HvWVpl2z7ylum/Untitled?node-id=0-1&p=f" />
-                    <Card img="/p8.png" title="AI Hero Page Design (Figma)" link="https://www.figma.com/design/FK8c11ft3veaHIvPIKlzzF/Untitled?node-id=1-2" />
+                    <Card img="/sellergrowthvalley.png" title="Seller Growth " link="https://sellergrowthvalley.com/" />
+                    <Card img="/alphotix.png" title="Digital Agency" link="https://alphotix.com/" />
+                    <Card img="/nextvisioncontracting.png" title="Digital Agency" link="https://nextvisioncontracting.com/" />
+                    <Card img="/clinicwebdesign.png" title="Clinic Web Design (Figma)" link="https://www.figma.com/design/pfJLhjIq6HvWVpl2z7ylum/Untitled?node-id=0-1&p=f" />
+                    <Card img="/aiheropage.png" title="AI Hero Page Design (Figma)" link="https://www.figma.com/design/FK8c11ft3veaHIvPIKlzzF/Untitled?node-id=1-2" />
+                    <Card img="/posales.png" title="POSales System" link="https://github.com/Haseeb178/POSales" />
+                    <Card img="/techshop.png" title="Tech-Shop" link="https://github.com/Haseeb178/techshop-project" />
+                    <Card img="/netflixclone.png" title="Netflix-Clone" link="https://github.com/Haseeb178/netflix-clone" />
+                    <Card img="/brandpromoting.png" title="Brand Promoting" link="https://github.com/Haseeb178/Brand-Promoting-Web" />
+                    
                 </div>
             </section>
         </FadeIn>

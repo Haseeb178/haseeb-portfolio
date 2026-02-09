@@ -38,10 +38,10 @@ export default function Projects() {
 
         <div className="section-box">
           <div className="grid md:grid-cols-4 gap-6">
-            <Card img="/p1.png" title="POSales System" link="https://github.com/Haseeb178/POSales" />
-            <Card img="/p2.png" title="Tech-Shop" link="https://github.com/Haseeb178/techshop-project" />
-            <Card img="/p3.png" title="Netflix-Clone" link="https://github.com/Haseeb178/netflix-clone" />
-            <Card img="/p4.png" title="Brand Promoting" link="https://github.com/Haseeb178/Brand-Promoting-Web" />
+            <Card img="/sellergrowthvalley.png" title="Seller Growth " link="https://sellergrowthvalley.com/" />
+            <Card img="/alphotix.png" title="Digital Agency" link="https://alphotix.com/" />
+            <Card img="/nextvisioncontracting.png" title="Digital Agency" link="https://nextvisioncontracting.com/" />
+            <Card img="/clinicwebdesign.png" title="Clinic Web Design (Figma)" link="https://www.figma.com/design/pfJLhjIq6HvWVpl2z7ylum/Untitled?node-id=0-1&p=f" />
           </div>
 
           {/* SEE MORE */}
